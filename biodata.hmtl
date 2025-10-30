@@ -1,0 +1,15 @@
+<!--bio-data-->
+<!--first day of learning programming-->
+<html>
+  <h2>Nama saya</h2>
+  <h1>hobi</h1>
+    <ul>
+      <li>repair elektronik</li>
+      <li>Game</li>
+      <li>mendengarkan musik</li>
+      <li>Membaca noveel</li>
+    </ul>
+    <h2>profil instagram</h2>
+      <img src="https://asset-2.tribunnews.com/tribunnews/foto/bank/images/gorila-fuck_20150721_143018.jpg" alt="profil instagram">
+ <h2>Foto saya</h2>
+ </html>
